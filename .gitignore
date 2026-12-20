@@ -1,0 +1,50 @@
+# Private keys, certificates, and CSRs (NEVER commit!)
+certs/
+*.key
+*.pem
+*.crt
+*.cer
+*.csr
+*.der
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Local access logs and generated test reports
+logs/
+*.log
+report.html
+*_report.html
+test-reports/
+
+# Python bytecode, caches, and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
